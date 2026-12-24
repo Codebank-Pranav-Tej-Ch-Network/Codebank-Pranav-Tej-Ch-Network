@@ -6,7 +6,7 @@
 
 Exploring **Reinforcement Learning** (quant & robotics), **Green AI / Sustainable Software**, and **Multimodal & Federated ML**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Codebank-Pranav-Tej-Ch-Network)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 [![CV](https://img.shields.io/badge/CV-4B5563?style=flat-square&logo=latex&logoColor=white)](YOUR_CV_LINK)
@@ -46,9 +46,9 @@ Exploring **Reinforcement Learning** (quant & robotics), **Green AI / Sustainabl
 ### GitHub Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=00000000&title_color=E5E7EB&text_color=9CA3AF&icon_color=60A5FA&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=00000000&title_color=111827&text_color=4B5563&icon_color=2563EB&hide_border=true" />
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true" width="460" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Codebank-Pranav-Tej-Ch-Network&show_icons=true&bg_color=00000000&title_color=E5E7EB&text_color=9CA3AF&icon_color=60A5FA&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Codebank-Pranav-Tej-Ch-Network&show_icons=true&bg_color=00000000&title_color=111827&text_color=4B5563&icon_color=2563EB&hide_border=true" />
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Codebank-Pranav-Tej-Ch-Network&show_icons=true&hide_border=true" width="460" />
 </picture>
 
 ---
