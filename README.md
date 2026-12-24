@@ -20,13 +20,8 @@
   </tr>
 </table>
 
-<!-- Arcade Contribution Graph (Galaga / Pac-Man / Breakout via GitHub Action below) -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Codebank-Pranav-Tej-Ch-Network/Codebank-Pranav-Tej-Ch-Network/output/galaga-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Codebank-Pranav-Tej-Ch-Network/Codebank-Pranav-Tej-Ch-Network/output/galaga-contribution-graph.svg" />
-    <img alt="Contribution Graph Game" src="https://raw.githubusercontent.com/Codebank-Pranav-Tej-Ch-Network/Codebank-Pranav-Tej-Ch-Network/output/galaga-contribution-graph-dark.svg" width="100%" />
-  </picture>
+  <img src="./assets/zafkiel-commits.svg" alt="Zafkiel Chrono-Commit Matrix" width="100%" />
 </p>
 
 ### Things I've Built
