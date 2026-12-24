@@ -1,0 +1,34 @@
+name: Update Zafkiel Chrono-Commit Matrix
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/zafkiel_commits.py"
+
+jobs:
+  build-zafkiel:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Generate Zafkiel SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ACTOR: ${{ github.repository_owner }}
+        run: python3 scripts/zafkiel_commits.py
+
+      - name: Commit updated SVG
+        run: |
+          git config user.name "zafkiel-bot"
+          git config user.email "actions@github.com"
+          git add assets/zafkiel-commits.svg
+          git diff --staged --quiet || git commit -m "chore(zafkiel): sync chrono-commit matrix"
+          git push
