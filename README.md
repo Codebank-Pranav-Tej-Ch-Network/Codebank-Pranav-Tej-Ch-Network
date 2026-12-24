@@ -1,55 +1,63 @@
-<div align="left">
+<table>
+  <tr>
+    <td width="44%" align="center" valign="middle">
+      <img src="https://media1.tenor.com/m/kwua3gMiSXEAAAAC/kurumi-tokisaki-date-a-live.gif" width="100%" alt="Kurumi Tokisaki" />
+    </td>
+    <td width="56%" valign="middle">
+      <h3>Pranav Tej</h3>
+      <p>
+        CS @ <strong>IIT Tirupati</strong> · Head, <a href="https://github.com/Sigma-Squad">Sigma Squad</a> · Research @ <a href="https://github.com/RISHA-LAB-IITT">RISHA Lab</a> &amp; VDU Works
+      </p>
+      <p>
+        Into <strong>Reinforcement Learning</strong> (quant &amp; robotics), <strong>Green AI</strong>, <strong>Systems</strong>, and <strong>Federated / Multimodal ML</strong>. Previously summer research intern @ IIT Hyderabad (8× A100s) and TA for Data Science &amp; ML.
+      </p>
+      <p>
+        <a href="https://www.linkedin.com/in/ch-venkata-sai-pranav-tej">LinkedIn</a> ·
+        <a href="mailto:YOUR_EMAIL@gmail.com">Email</a> ·
+        <a href="https://myanimelist.net/profile/YOUR_MAL_USERNAME">MyAnimeList</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-# Pranav Tej
+<!-- Arcade Contribution Graph (Galaga / Pac-Man / Breakout via GitHub Action below) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Codebank-Pranav-Tej-Ch-Network/Codebank-Pranav-Tej-Ch-Network/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Codebank-Pranav-Tej-Ch-Network/Codebank-Pranav-Tej-Ch-Network/output/galaga-contribution-graph.svg" />
+    <img alt="Contribution Graph Game" src="https://raw.githubusercontent.com/Codebank-Pranav-Tej-Ch-Network/Codebank-Pranav-Tej-Ch-Network/output/galaga-contribution-graph-dark.svg" width="100%" />
+  </picture>
+</p>
 
-**CS Undergrad @ IIT Tirupati · Head, Sigma Squad (AI/ML) · TA, Data Science & ML**
+### Things I've Built
 
-Exploring **Reinforcement Learning** (quant & robotics), **Green AI / Sustainable Software**, and **Multimodal & Federated ML**.
+- [**`_BLANK_CS209P-RISCV-Simulator`**](https://github.com/Codebank-Pranav-Tej-Ch-Network/_BLANK_CS209P-RISCV-Simulator) — Cycle-accurate RV32I 5-stage pipeline simulator in C++17 with split L1/L2 caches, DTLB, and 2-level page tables.
+- [**`Federated-VLMs-Edge-Devices`**](https://github.com/Codebank-Pranav-Tej-Ch-Network/Federated-VLMs-Edge-Devices-for-Image-Captioning) — Federated fine-tuning of BLIP & CLIP+DistilGPT-2 under a strict 16 GB edge memory ceiling.
+- [**`Adversarial-Two-Player-Chess`**](https://github.com/Codebank-Pranav-Tej-Ch-Network/Adversarial-Two-Player-Chess) — Benchmarking Alpha-Beta Pruning vs. best-first MT-SSS* in adversarial game trees.
+- [**`AttorneysinRAGs-LexGuard`**](https://github.com/Codebank-Pranav-Tej-Ch-Network/AttorneysinRAGs-LexGuard) — Local CPU-friendly RAG auditor (Ollama + ChromaDB + FastAPI) checking website ToS against India's IT Act & DPDP Act 2023.
+- **Ongoing / Research** — Soft Actor-Critic (SAC) benchmarks in PyTorch, JAX→PyTorch `MagicLens` port, privacy-preserving VDU pipelines, energy profiling for NLP libs, and open-source PRs (`OpenEnv`, `verifiers`).
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Codebank-Pranav-Tej-Ch-Network)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ch-venkata-sai-pranav-tej/)
-[![CV](https://img.shields.io/badge/CV-4B5563?style=flat-square&logo=latex&logoColor=white)](YOUR_CV_LINK)
+### Stack
 
-</div>
-
----
-
-### Current Focus
-
-- **Research:** Privacy-preserving visual document understanding & PII detection (*VDU Works*); energy profiling for NLP pipelines and federated code translation (*RISHA Labs*).
-- **Previously:** Summer Research Intern at **IIT Hyderabad** — scaled federated multimodal image captioning (BLIP Omni-LoRA, FedMix, CoCa) across 8x A100 GPUs.
-- **Open Source:** Bug fixes, regression tests, and RL environment tooling (`openenv/OpenEnv`, `PrimeIntellect-ai/verifiers`).
-
----
-
-### Selected Builds
-
-| Project | Domain | Highlights |
-| :--- | :--- | :--- |
-| **[RISC-V RV32I Simulator](LINK)** | Computer Architecture | Cycle-accurate C++17 5-stage pipeline with hazard detection, split L1/L2 caches, DTLB & 2-level page tables (1.3M+ memory accesses). |
-| **[Soft Actor-Critic (SAC)](LINK)** | Reinforcement Learning | From-scratch PyTorch implementation with twin critics, Polyak target averaging, and automatic entropy temperature tuning. |
-| **[MagicLens-PyTorch](LINK)** | Multimodal Retrieval | CPU-friendly JAX-to-PyTorch port reproducing FashionIQ retrieval benchmarks (R@10: 25.4, R@50: 46.7). |
-| **[LexGuard](LINK)** | Privacy & Local AI | CPU-optimized browser extension + Ollama/ChromaDB RAG auditing website ToS against India's IT Act & DPDP Act 2023. |
-| **[SigmaFlux](LINK)** | Computer Vision | Automated digitization pipeline for tabular attendance sheets via signature detection. |
-
----
-
-### Core Stack
-
-- **Languages:** `C++17` · `Python` · `C` · `RISC-V Assembly` · `Verilog` · `Java`
-- **ML & Systems:** `PyTorch` · `Hugging Face Accelerate` · `SLURM` · `CUDA` · `Docker` · `Ollama` · `FastAPI`
-- **Environment:** `Linux / WSL2` · `tmux` · `Vim` · `uv` · `LaTeX`
-
----
-
-### GitHub Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Codebank-Pranav-Tej-Ch-Network&show_icons=true&bg_color=00000000&title_color=E5E7EB&text_color=9CA3AF&icon_color=60A5FA&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Codebank-Pranav-Tej-Ch-Network&show_icons=true&bg_color=00000000&title_color=111827&text_color=4B5563&icon_color=2563EB&hide_border=true" />
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Codebank-Pranav-Tej-Ch-Network&show_icons=true&hide_border=true" width="460" />
-</picture>
+`C++17` · `Python` · `C` · `RISC-V` · `Verilog` · `PyTorch` · `CUDA` · `SLURM` · `FastAPI` · `Docker` · `Ollama` · `Linux / WSL2` · `tmux` · `Vim` · `LaTeX`
 
 ---
 
-*Off the keyboard: 10+ years of Carnatic vocal & violin, competitive programming, and tinkering with local open-source setups.*
+### Off the Keyboard
+
+<table>
+  <tr>
+    <td width="64%" valign="middle">
+      <p>
+        10+ years of Carnatic vocal &amp; violin. When I'm not staring at segfaults or loss curves, I'm probably deep into a Light Novel, Web Novel, or Visual Novel.
+      </p>
+      <p>
+        Full list &amp; ratings → <a href="https://myanimelist.net/profile/YOUR_MAL_USERNAME"><strong>MyAnimeList</strong></a>
+      </p>
+    </td>
+    <td width="36%" align="center" valign="middle">
+      <img src="https://media1.tenor.com/m/fk3ZNWLimxUAAAAd/eletric.gif" width="100%" alt="Misaka Railgun" />
+      <sub><sub>me redirecting CUDA OOMs</sub></sub>
+    </td>
+  </tr>
+</table>
