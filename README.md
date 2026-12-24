@@ -7,8 +7,7 @@
 Exploring **Reinforcement Learning** (quant & robotics), **Green AI / Sustainable Software**, and **Multimodal & Federated ML**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Codebank-Pranav-Tej-Ch-Network)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ch-venkata-sai-pranav-tej/)
 [![CV](https://img.shields.io/badge/CV-4B5563?style=flat-square&logo=latex&logoColor=white)](YOUR_CV_LINK)
 
 </div>
