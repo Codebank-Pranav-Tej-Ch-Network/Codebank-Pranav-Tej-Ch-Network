@@ -1,17 +1,19 @@
-<img src="./assets/kirito.gif" width="92" align="right" alt="Kirito waving hi" />
-
 # Ch Venkata Sai Pranav Tej
 
 **B.Tech CSE '28, IIT Tirupati (CGPA 9.04) · Systems, Efficient AI/ML & RL · Hyderabad, India**
 
-[![Website](https://img.shields.io/badge/Website-personal--site-18181B?style=flat-square&logo=cloudflare&logoColor=F38020)](https://personal-website.chpranavtej.workers.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pranav--tej-18181B?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ch-venkata-sai-pranav-tej/)
-[![X](https://img.shields.io/badge/X-@ChVSPranavTej-18181B?style=flat-square&logo=x&logoColor=FFFFFF)](https://x.com/ChVSPranavTej)
-[![Email](https://img.shields.io/badge/Email-cs24b057@iittp.ac.in-18181B?style=flat-square&logo=minutemailer&logoColor=A855F7)](mailto:cs24b057@iittp.ac.in)
+<p>
+  <a href="https://personal-website.chpranavtej.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/website-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/website-light.svg" /><img src="./assets/badges/website-light.svg" height="28" alt="Website: personal-site" /></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ch-venkata-sai-pranav-tej/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/linkedin-light.svg" /><img src="./assets/badges/linkedin-light.svg" height="28" alt="LinkedIn" /></picture></a>&nbsp;
+  <a href="https://x.com/ChVSPranavTej"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/x-light.svg" /><img src="./assets/badges/x-light.svg" height="28" alt="X: @ChVSPranavTej" /></picture></a>&nbsp;
+  <a href="mailto:cs24b057@iittp.ac.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/email-light.svg" /><img src="./assets/badges/email-light.svg" height="28" alt="Email: cs24b057@iittp.ac.in" /></picture></a>
+</p>
 
-<br clear="right" />
+<img src="./assets/kirito.gif" width="165" align="left" alt="Kirito waving hi" />
 
 Hey, I'm **Pranav**, a CS undergrad at IIT Tirupati working at the overlap of **efficient AI/ML, reinforcement learning, and low-level systems**. I like building things that hold up under real hardware ceilings: quantized distillation, federated edge training, RL post-training, and bare-metal OS and architecture code. If it fits in memory without OOMing and passes its benchmarks honestly, I'm happy.
+
+<br clear="left" />
 
 ### Research & Roles
 
