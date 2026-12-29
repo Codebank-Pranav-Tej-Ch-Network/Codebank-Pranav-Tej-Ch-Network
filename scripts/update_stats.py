@@ -17,6 +17,9 @@ query($login: String!, $cursor: String) {
     contributionsCollection {
       totalCommitContributions
       restrictedContributionsCount
+      contributionCalendar {
+        totalContributions
+      }
     }
     pullRequests {
       totalCount
@@ -112,10 +115,10 @@ def graphql_request(token, query, variables):
 
 
 def fetch_github_stats(username, token):
+    contributions = 0
     commits = 0
     prs = 0
     repo_count = 0
-    stars = 0
     lang_totals = {}
     lang_colors = {}
 
@@ -134,6 +137,9 @@ def fetch_github_stats(username, token):
                 contrib.get("totalCommitContributions", 0)
                 + contrib.get("restrictedContributionsCount", 0)
             )
+            contributions = (
+                (contrib.get("contributionCalendar") or {}).get("totalContributions", commits)
+            )
             prs = user["pullRequests"]["totalCount"]
             repo_count = user["repositories"]["totalCount"]
             first_page = False
@@ -142,7 +148,6 @@ def fetch_github_stats(username, token):
         for node in repos.get("nodes") or []:
             if not node:
                 continue
-            stars += node.get("stargazerCount", 0)
             edges = (node.get("languages") or {}).get("edges") or []
             for edge in edges:
                 size = edge.get("size", 0)
@@ -172,10 +177,10 @@ def fetch_github_stats(username, token):
 
     return {
         "username": username,
+        "contributions": contributions,
         "commits": commits,
         "prs": prs,
         "repos": repo_count,
-        "stars": stars,
         "top_languages": top_languages,
     }
 
@@ -184,10 +189,10 @@ def sample_stats_for_dry_run(username):
     """Local-only sample payload used exclusively with --dry-run to verify SVG XML."""
     return {
         "username": username,
+        "contributions": 1412,
         "commits": 1248,
         "prs": 34,
         "repos": 28,
-        "stars": 19,
         "top_languages": [
             {"name": "Python", "pct": 52.4, "color": "#3572A5"},
             {"name": "C++", "pct": 18.6, "color": "#F34B7D"},
@@ -211,10 +216,10 @@ def render_svg(stats, theme_name):
     username = escape(str(stats["username"]))
 
     metrics = [
-        ("Commits (1Y)", f"{int(stats['commits']):,}", 28, 78),
-        ("Pull Requests", f"{int(stats['prs']):,}", 192, 78),
-        ("Repositories", f"{int(stats['repos']):,}", 28, 134),
-        ("Stars", f"{int(stats['stars']):,}", 192, 134),
+        ("Contributions (1Y)", f"{int(stats['contributions']):,}", 28, 78),
+        ("Commits (1Y)", f"{int(stats['commits']):,}", 192, 78),
+        ("Pull Requests", f"{int(stats['prs']):,}", 28, 134),
+        ("Repositories", f"{int(stats['repos']):,}", 192, 134),
     ]
 
     metrics_svg = []

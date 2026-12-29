@@ -3,7 +3,10 @@
 **B.Tech CSE '28, IIT Tirupati (CGPA 9.04) · Systems, Efficient AI/ML & RL · Hyderabad, India**
 
 <p>
-  <a href="https://personal-website.chpranavtej.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/website-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/website-light.svg" /><img src="./assets/badges/website-light.svg" height="28" alt="Personal Website" /></picture></a>&nbsp;
+  <a href="https://personal-website.chpranavtej.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/portfolio-banner-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/portfolio-banner-light.svg" /><img src="./assets/badges/portfolio-banner-light.svg" width="560" alt="Personal Website and Portfolio" /></picture></a>
+</p>
+
+<p>
   <a href="https://www.linkedin.com/in/ch-venkata-sai-pranav-tej/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/linkedin-light.svg" /><img src="./assets/badges/linkedin-light.svg" height="28" alt="LinkedIn" /></picture></a>&nbsp;
   <a href="https://x.com/ChVSPranavTej"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/x-light.svg" /><img src="./assets/badges/x-light.svg" height="28" alt="X: @ChVSPranavTej" /></picture></a>&nbsp;
   <a href="mailto:cs24b057@iittp.ac.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/email-light.svg" /><img src="./assets/badges/email-light.svg" height="28" alt="Email: cs24b057@iittp.ac.in" /></picture></a>
