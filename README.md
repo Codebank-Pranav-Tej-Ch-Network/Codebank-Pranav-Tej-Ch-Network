@@ -15,8 +15,7 @@ Hey, I'm **Pranav**, a CS undergrad at IIT Tirupati working at the overlap of **
 
 ### Research & Roles
 
-- **Research Intern @ VIGIL, IIT Hyderabad**: Federated Learning for radiology captioning under Prof. C. Krishna Mohan & Dr. K. Naveen Kumar ([Federated-VLMs-Edge-Devices](https://github.com/Codebank-Pranav-Tej-Ch-Network/Federated-VLMs-Edge-Devices-for-Image-Captioning)).
-- **Project Member @ VCL, IISc Bengaluru**: Composed Image Retrieval (`MagicLens-PyTorch`) under Prof. Anirban Chakraborty.
+- **Ex-Research Intern @ VIGIL, IIT Hyderabad**: Federated Learning for radiology captioning under Prof. C. Krishna Mohan & Dr. K. Naveen Kumar ([Federated-VLMs-Edge-Devices](https://github.com/Codebank-Pranav-Tej-Ch-Network/Federated-VLMs-Edge-Devices-for-Image-Captioning)).
 - **Undergraduate Researcher @ [RISHA Lab](https://github.com/RISHA-LAB-IITT), IIT Tirupati**: Green Software & Systems.
 - **Club Head @ [Sigma Squad](https://github.com/Sigma-Squad)**: AI/ML Club, IIT Tirupati.
 
@@ -100,7 +99,7 @@ Hey, I'm **Pranav**, a CS undergrad at IIT Tirupati working at the overlap of **
     <tr>
       <td valign="middle">
         <p>
-          10+ years of Indian Classical Carnatic Vocal &amp; Violin (Sargam, Inter-IIT Cultural Meet 8.0). When I step away from segfaults, loss curves, and the occasional CTF with <a href="https://ctftime.org/team/177031">Digital Wizards</a>, I'm usually unwinding with an anime or a long visual novel.
+          I have 10+ years of Indian Classical Carnatic Vocal &amp; Violin. When I step away from segfaults, loss curves, and the occasional CTF with <a href="https://ctftime.org/team/177031">Digital Wizards</a>, I'm usually unwinding with an anime, manga, or a long LN, WN or VN. I play gacha games occasionally.
         </p>
         <p>
           <a href="https://myanimelist.net/profile/AkaTsuki-Kazuki"><img src="https://img.shields.io/badge/MyAnimeList-AkaTsuki--Kazuki-18181B?style=flat-square&logo=myanimelist&logoColor=2E51A2" alt="MyAnimeList profile" /></a>
@@ -108,7 +107,7 @@ Hey, I'm **Pranav**, a CS undergrad at IIT Tirupati working at the overlap of **
       </td>
       <td align="center" valign="middle" width="210">
         <img src="./assets/aokana.gif" width="180" alt="Misaki vibing" /><br />
-        <sub>when the loss curve finally behaves</sub>
+        <sub>when the loss & eval curves finally behave</sub>
       </td>
     </tr>
   </table>
