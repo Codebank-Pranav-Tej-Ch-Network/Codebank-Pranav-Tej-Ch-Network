@@ -1,58 +1,117 @@
+<img src="./assets/kirito.gif" width="92" align="right" alt="Kirito waving hi" />
+
+# Ch Venkata Sai Pranav Tej
+
+**B.Tech CSE '28, IIT Tirupati (CGPA 9.04) · Systems, Efficient AI/ML & RL · Hyderabad, India**
+
+[![Website](https://img.shields.io/badge/Website-personal--site-18181B?style=flat-square&logo=cloudflare&logoColor=F38020)](https://personal-website.chpranavtej.workers.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pranav--tej-18181B?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ch-venkata-sai-pranav-tej/)
+[![X](https://img.shields.io/badge/X-@ChVSPranavTej-18181B?style=flat-square&logo=x&logoColor=FFFFFF)](https://x.com/ChVSPranavTej)
+[![Email](https://img.shields.io/badge/Email-cs24b057@iittp.ac.in-18181B?style=flat-square&logo=minutemailer&logoColor=A855F7)](mailto:cs24b057@iittp.ac.in)
+
+<br clear="right" />
+
+### `whoami`
+
+Hey, I'm **Pranav**, a CS undergrad at IIT Tirupati working at the overlap of **efficient AI/ML, reinforcement learning, and low-level systems**. I like building things that hold up under real hardware ceilings: quantized distillation, federated edge training, RL post-training, and bare-metal OS and architecture code. If it fits in memory without OOMing and passes its benchmarks honestly, I'm happy.
+
+### Research & Roles
+
+- **Research Intern @ VIGIL, IIT Hyderabad**: Federated Learning for radiology captioning under Prof. C. Krishna Mohan & Dr. K. Naveen Kumar ([Federated-VLMs-Edge-Devices](https://github.com/Codebank-Pranav-Tej-Ch-Network/Federated-VLMs-Edge-Devices-for-Image-Captioning)).
+- **Project Member @ VCL, IISc Bengaluru**: Composed Image Retrieval (`MagicLens-PyTorch`) under Prof. Anirban Chakraborty.
+- **Undergraduate Researcher @ [RISHA Lab](https://github.com/RISHA-LAB-IITT), IIT Tirupati**: Green Software & Systems.
+- **Club Head @ [Sigma Squad](https://github.com/Sigma-Squad)**: AI/ML Club, IIT Tirupati.
+
+### Selected Work
+
 <table>
   <tr>
-    <td width="44%" align="center" valign="middle">
-      <img src="https://media1.tenor.com/m/kwua3gMiSXEAAAAC/kurumi-tokisaki-date-a-live.gif" width="100%" alt="Kurumi Tokisaki" />
+    <th colspan="2" align="left">AI/ML &amp; RL</th>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Real-Time Hindi-English Streaming S2ST</strong><br />
+      <sub><code>Sarvam AI, Inter IIT Tech Meet 15.0</code> | <code>Lead, Part B</code> | <code>Private</code></sub><br /><br />
+      Built Hinglish text generation (11.4k tasks), 6-model/40-voice TTS, a 3-model MTL cascade (2.42 MetricX, 98.96% audit pass), and Bulbul v3 target synthesis (117.5k WAVs), and assisted in GRPO-R4 LoRA ablations on Hibiki-Zero-3B (8xA100) cutting team audio LAAL 4.11 s -> 3.36 s (+5.4% number recall, 0 silence hallucinations).
     </td>
-    <td width="56%" valign="middle">
-      <h3>Pranav Tej</h3>
-      <p>
-        CS @ <strong>IIT Tirupati</strong> · Head, <a href="https://github.com/Sigma-Squad">Sigma Squad</a> · Research @ <a href="https://github.com/RISHA-LAB-IITT">RISHA Lab</a> &amp; VDU Works
-      </p>
-      <p>
-        Into <strong>Reinforcement Learning</strong> (quant &amp; robotics), <strong>Green AI</strong>, <strong>Systems</strong>, and <strong>Federated / Multimodal ML</strong>. Previously summer research intern @ IIT Hyderabad (8× A100s) and TA for Data Science &amp; ML.
-      </p>
-      <p>
-        <a href="https://www.linkedin.com/in/ch-venkata-sai-pranav-tej">LinkedIn</a> ·
-        <a href="mailto:YOUR_EMAIL@gmail.com">Email</a> ·
-        <a href="https://myanimelist.net/profile/YOUR_MAL_USERNAME">MyAnimeList</a>
-      </p>
+    <td width="50%" valign="top">
+      <strong>Offline Feature-Based VLM Distillation</strong><br />
+      <sub><code>CS303P</code> | <code>Solo</code></sub><br /><br />
+      Distilled Qwen2.5-VL-72B into a 4-bit NF4 Qwen2-VL-2B student (122x compression, 2.59 MB LoRA, 0.9352 mAP@0.50 on BDD100K, 100% offline).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Codebank-Pranav-Tej-Ch-Network/chest-xray-neumonia-detection-competition">Pediatric Chest X-Ray Pneumonia Detection</a></strong><br />
+      <sub><code>EE506L</code> | <code>Solo, 1st Place</code></sub><br /><br />
+      0.99640 Public / 0.99029 Private LB trained strictly from scratch using a 320x320 CNN ensemble + radiographic stacker.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Soft Actor-Critic (SAC) &amp; Ablations</strong><br />
+      <sub><code>CS533L</code> | <code>Solo</code></sub><br /><br />
+      From-scratch PyTorch implementation (-128.7 +/- 0.5 across 50 fixed starts; analytic gradient verified to 6 decimals).
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left">Systems &amp; OS</th>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>xv6 Lightweight Hypervisor, GPU MMIO Passthrough &amp; SMP Sync</strong><br />
+      <sub><code>CS309L</code> | <code>Solo</code> · <a href="https://github.com/Codebank-Pranav-Tej-Ch-Network/xv6-vmm-gpu-mmio-passthrough">vmm-gpu</a> · <a href="https://github.com/Codebank-Pranav-Tej-Ch-Network/xv6-kernel-sync-deadlock-seqlock">kernel-sync</a></sub><br /><br />
+      Ring-3 GPU BAR passthrough (<code>0x02000000</code>), trap-and-emulate VMM, 64B-aligned semaphores, 3-policy WFG deadlock engine, and <code>mfence</code> seqlocks.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Codebank-Pranav-Tej-Ch-Network/_BLANK_CS209P-RISCV-Simulator">Cycle-Accurate RISC-V RV32I Simulator</a></strong><br />
+      <sub><code>CS209L/M</code> | <code>Co-Author</code></sub><br /><br />
+      C++17 5-stage pipeline, split-L1/unified-L2 caches, 2-level page table + DTLB shootdown benchmarked over 1.3M+ accesses.
     </td>
   </tr>
 </table>
+
+### Core Stack
+
+**Languages:** ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-18181B?style=flat-square&logo=cplusplus&logoColor=00599C) ![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6)
+
+**ML & RL:** ![PyTorch](https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![HuggingFace](https://img.shields.io/badge/HuggingFace-18181B?style=flat-square&logo=huggingface&logoColor=FFD21E) ![CUDA](https://img.shields.io/badge/CUDA-18181B?style=flat-square&logo=nvidia&logoColor=76B900)
+
+**Systems & Infra:** ![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=FCC624) ![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032) ![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=009688) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1) ![SLURM](https://img.shields.io/badge/SLURM-18181B?style=flat-square&labelColor=18181B&color=A855F7)
+
+### Activity
 
 <p align="center">
-  <img src="./assets/zafkiel-commits.svg" alt="Zafkiel Chrono-Commit Matrix" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Codebank-Pranav-Tej-Ch-Network/Codebank-Pranav-Tej-Ch-Network/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Codebank-Pranav-Tej-Ch-Network/Codebank-Pranav-Tej-Ch-Network/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Codebank-Pranav-Tej-Ch-Network/Codebank-Pranav-Tej-Ch-Network/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </p>
 
-### Things I've Built
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub activity summary" src="./assets/stats-light.svg" width="720" />
+  </picture>
+</p>
 
-- [**`_BLANK_CS209P-RISCV-Simulator`**](https://github.com/Codebank-Pranav-Tej-Ch-Network/_BLANK_CS209P-RISCV-Simulator) — Cycle-accurate RV32I 5-stage pipeline simulator in C++17 with split L1/L2 caches, DTLB, and 2-level page tables.
-- [**`Federated-VLMs-Edge-Devices`**](https://github.com/Codebank-Pranav-Tej-Ch-Network/Federated-VLMs-Edge-Devices-for-Image-Captioning) — Federated fine-tuning of BLIP & CLIP+DistilGPT-2 under a strict 16 GB edge memory ceiling.
-- [**`Adversarial-Two-Player-Chess`**](https://github.com/Codebank-Pranav-Tej-Ch-Network/Adversarial-Two-Player-Chess) — Benchmarking Alpha-Beta Pruning vs. best-first MT-SSS* in adversarial game trees.
-- [**`AttorneysinRAGs-LexGuard`**](https://github.com/Codebank-Pranav-Tej-Ch-Network/AttorneysinRAGs-LexGuard) — Local CPU-friendly RAG auditor (Ollama + ChromaDB + FastAPI) checking website ToS against India's IT Act & DPDP Act 2023.
-- **Ongoing / Research** — Soft Actor-Critic (SAC) benchmarks in PyTorch, JAX→PyTorch `MagicLens` port, privacy-preserving VDU pipelines, energy profiling for NLP libs, and open-source PRs (`OpenEnv`, `verifiers`).
-
-### Stack
-
-`C++17` · `Python` · `C` · `RISC-V` · `Verilog` · `PyTorch` · `CUDA` · `SLURM` · `FastAPI` · `Docker` · `Ollama` · `Linux / WSL2` · `tmux` · `Vim` · `LaTeX`
-
----
-
-### Off the Keyboard
-
-<table>
-  <tr>
-    <td width="64%" valign="middle">
-      <p>
-        10+ years of Carnatic vocal &amp; violin. When I'm not staring at segfaults or loss curves, I'm probably deep into a Light Novel, Web Novel, or Visual Novel.
-      </p>
-      <p>
-        Full list &amp; ratings → <a href="https://myanimelist.net/profile/YOUR_MAL_USERNAME"><strong>MyAnimeList</strong></a>
-      </p>
-    </td>
-    <td width="36%" align="center" valign="middle">
-      <img src="https://media1.tenor.com/m/fk3ZNWLimxUAAAAd/eletric.gif" width="100%" alt="Misaka Railgun" />
-      <sub><sub>me redirecting CUDA OOMs</sub></sub>
-    </td>
-  </tr>
-</table>
+<details>
+  <summary><strong>Off the Clock (Anime, VNs &amp; Music)</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td valign="middle">
+        <p>
+          10+ years of Indian Classical Carnatic Vocal &amp; Violin (Sargam, Inter-IIT Cultural Meet 8.0). When I step away from segfaults, loss curves, and the occasional CTF with <a href="https://ctftime.org/team/177031">Digital Wizards</a>, I'm usually unwinding with an anime or a long visual novel.
+        </p>
+        <p>
+          <a href="https://myanimelist.net/profile/AkaTsuki-Kazuki"><img src="https://img.shields.io/badge/MyAnimeList-AkaTsuki--Kazuki-18181B?style=flat-square&logo=myanimelist&logoColor=2E51A2" alt="MyAnimeList profile" /></a>
+        </p>
+      </td>
+      <td align="center" valign="middle" width="210">
+        <img src="./assets/aokana.gif" width="180" alt="Misaki vibing" /><br />
+        <sub>when the loss curve finally behaves</sub>
+      </td>
+    </tr>
+  </table>
+</details>
