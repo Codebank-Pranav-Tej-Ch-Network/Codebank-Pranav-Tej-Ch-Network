@@ -95,13 +95,13 @@ Hey, I'm **Pranav**, a CS undergrad at IIT Tirupati working at the overlap of **
 </p>
 
 <details>
-  <summary><strong>Off the Clock (Anime, VNs &amp; Music)</strong></summary>
+  <summary><strong>Off the Clock (Music &amp; Anime, Manga, LNs/WNs/VNs)</strong></summary>
   <br />
   <table>
     <tr>
       <td valign="middle">
         <p>
-          I have 10+ years of Indian Classical Carnatic Vocal &amp; Violin. When I step away from segfaults, loss curves, and the occasional CTF with <a href="https://ctftime.org/team/177031">Digital Wizards</a>, I'm usually unwinding with an anime, manga, or a long LN, WN or VN. I play gacha games occasionally.
+          I have been practicing Indian Classical Carnatic Vocal &amp; Violin for the past 10+ years. When I step away from segfaults, loss curves, and the occasional CTF with <a href="https://ctftime.org/team/177031">Digital Wizards</a>, I'm usually unwinding with an anime, manga, or a long LN, WN or VN. I play gacha games occasionally.
         </p>
         <p>
           <a href="https://myanimelist.net/profile/AkaTsuki-Kazuki"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/mal-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/badges/mal-light.svg" /><img src="./assets/badges/mal-light.svg" height="28" alt="MyAnimeList: AkaTsuki-Kazuki" /></picture></a>
