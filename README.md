@@ -11,9 +11,7 @@
 
 <br clear="right" />
 
-### `whoami`
-
-Hey, I'm **Pranav**, a CS undergrad at IIT Tirupati working at the overlap of **efficient AI/ML, reinforcement learning, and low-level systems**. I like building things that hold up under real hardware ceilings: quantized distillation, federated edge training, RL post-training, and bare-metal OS and architecture code. If it fits in memory without OOMing and passes its benchmarks honestly, I'm happy.
+Hey, I'm **Pranav Tej**, a CS undergrad at IIT Tirupati working at the overlap of **efficient AI/ML, reinforcement learning, and low-level systems**. I like building things that hold up under real hardware ceilings: quantized distillation, federated edge training, RL post-training, and bare-metal OS and architecture code. If it fits in memory without OOMing and passes its benchmarks honestly, I'm happy.
 
 ### Research & Roles
 
